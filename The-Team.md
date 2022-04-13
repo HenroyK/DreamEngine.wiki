@@ -3,8 +3,13 @@
 Contact information:
  
 Ainslie Holland: ainslieholland@gmail.com
+
 Thomas McDonald: tmcd0683@gmail.com
+
 Venkatesh Aravendan (V): venki.aravendan@gmail.com
+
 Andrew Ogilvie (Ogz): a.nateogz2041@gmail.com
+
 Nathan Edwards (Sky): n.halo@hotmail.com
+
 Alec Stewart: stewart.aw99@gmail.com 
