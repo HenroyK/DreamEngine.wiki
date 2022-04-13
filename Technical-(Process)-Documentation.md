@@ -1,0 +1,22 @@
+# Overview
+## Purpose
+(of document)
+## Scope
+(deliverable for PAX)
+## Technical challenges
+(demonstration focused, 1-5 minutes play)
+# Tech Design
+## Design patterns
+(any common design pattern?)
+# Coding standards
+(Camel case, name standard, comments etc)
+# Infrastructure
+## Game engine
+## Audio
+### Fmod
+# Schedule
+## Backlog
+### [Trello](https://trello.com/b/PAutgiyF/software-team-game-collab-project-2022)
+## Communication
+### Discord
+
