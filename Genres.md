@@ -1,0 +1,1 @@
+Single genre is clearer but often less interesting. Genre combinations can be risky. Beware of ‘tired’ genres.
