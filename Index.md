@@ -2,7 +2,6 @@
 
 [[Genres]]
 
-[[Monetization]]
 
 [[Objectives and progress]]
 
