@@ -4,7 +4,23 @@ Welcome to the Delusion wiki!
 
 ## [[Index]]
 
+# [[Concept statement]]
 
+# [[Genres]]
+
+# [[Objectives and progress]]
+
+# [[Technical (Process) Documentation]]
+
+# [[The brand identity and intended audience]]
+
+# [[The machinery]]
+
+# [[The Platform]]
+
+# [[The schedule]]
+
+# [[The Team]]
 
 
 
