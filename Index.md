@@ -1,20 +1,19 @@
 # [[Concept statement]]
 
-[[Genres]]
+# [[Genres]]
 
+# [[Objectives and progress]]
 
-[[Objectives and progress]]
+# [[Technical (Process) Documentation]]
 
-[[Technical (Process) Documentation]]
+# [[The brand identity and intended audience]]
 
-[[The brand identity and intended audience]]
+# [[The machinery]]
 
-[[The machinery]]
+# [[The Platform]]
 
-[[The Platform]]
+# [[The schedule]]
 
-[[The schedule]]
+# [[The Team]]
 
-[[The Team]]
-
-[[Visual and Audio Style]]
+# [[Visual and Audio Style]]
