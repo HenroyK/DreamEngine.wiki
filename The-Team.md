@@ -2,7 +2,7 @@
 
 Contact information:
  
-Ainslie Holland: ainslieholland@gmail.com
+Ainslie Holland: ainslieholland@gmail.com Creative Director / Artist
 
 Thomas McDonald: tmcd0683@gmail.com
 
