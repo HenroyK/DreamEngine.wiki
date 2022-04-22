@@ -4,7 +4,7 @@ Contact information:
  
 Ainslie Holland: ainslieholland@gmail.com Creative Director / Artist
 
-Thomas McDonald: tmcd0683@gmail.com
+Thomas McDonald: tmcd0683@gmail.com Animator / Artist
 
 Venkatesh Aravendan (V): venki.aravendan@gmail.com
 
