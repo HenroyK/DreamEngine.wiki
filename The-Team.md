@@ -6,6 +6,8 @@ Ainslie Holland: ainslieholland@gmail.com Creative Director / Artist
 
 Thomas McDonald: tmcd0683@gmail.com Animator / Artist
 
+Creating, animating and rigging models in 3d mainly using Autodesk Maya and blender.
+
 Venkatesh Aravendan (V): venki.aravendan@gmail.com
 
 Andrew Ogilvie (Ogz): a.nateogz2041@gmail.com
