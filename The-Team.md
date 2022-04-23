@@ -21,3 +21,7 @@ Lucas O'Connor: 102102115@student.swin.edu.au
 Heath Legg: heathlegg11@gmail.com Programmer
 
 Programming and the Unity platform.
+
+Henry Kavadias-Barnes: bkyrneh@gmail.com Lead Programmer
+
+Game engine management (unity), and script coding
