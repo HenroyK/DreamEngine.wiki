@@ -36,6 +36,4 @@ In a survey, players said that simple gameplay is the most important factor for 
 Limelight Networks. (2020). The State of Online Gaming 2020. Retrieved from Limelight Networks.
 
 
-## References:
-
 
