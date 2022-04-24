@@ -1,7 +1,7 @@
 The primary platform that the game will be played on is on PC with keyboard controls. 
 This platform has been chosen because it allows for ease of development and distribution.
 
-If the project goes smoothly, the team will add mobile support. This would be a nice addtion because the games mechanics and controls would be compatable on mobile since it is a side scrolling platform with limited GUI objects that won't clutter the phone screen.
+If the project goes smoothly, the team will add mobile support. This would be a nice addition because the games mechanics and controls would be compatible on mobile since it is a side scrolling platform with limited GUI objects that won't clutter the phone screen.
 
 <!---
 _* What delivery platform do you propose (web, mobile, PC, etc) and why?
