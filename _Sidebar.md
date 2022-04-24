@@ -1,4 +1,4 @@
-# Navigation Bar
+# Game Design Document
 
 ### [[Home]]
 
