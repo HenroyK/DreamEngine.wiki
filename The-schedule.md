@@ -3,7 +3,7 @@ For the schedule our group has been mainly using Trello for scheduling tasks and
 ### [Trello (Software team)](https://trello.com/b/PAutgiyF/software-team-game-collab-project-2022)
 ### [Trello (Whole team)](https://trello.com/b/h02v2y2N/game-project-2022)
 
-# Narrative: 
+# Narrative 
 https://docs.google.com/document/d/1fE2eS-cb8KdWQqs97sswTSO-KPD8lHQ_/edit
 
 # Draft level design
