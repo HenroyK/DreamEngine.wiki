@@ -26,4 +26,4 @@ Programming and the Unity platform.
 
 Henry Kavadias-Barnes: bkyrneh@gmail.com Lead Programmer
 
-Game engine management (unity), and script coding
+Programmer, Unity game engine setup, and GitHub repository Managemener
