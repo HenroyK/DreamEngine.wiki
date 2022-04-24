@@ -23,7 +23,7 @@ Also uses nostalgia and narrative
 12,117 reviews 76% positive  
 https://store.steampowered.com/app/232430/Gone_Home/  
 
-some stats that support our market  
+Some stats that support our market  
 
 38% of gamers are in the age range, 18-34, more than any other  
 https://www.statista.com/statistics/189582/age-of-us-video-game-players/  
