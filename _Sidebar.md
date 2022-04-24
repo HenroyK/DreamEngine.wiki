@@ -1,6 +1,6 @@
 # [[Home]]
 
-# [[Concept art and visual refernce]]
+# [[Concept art and visual reference]]
 
 # [[Concept statement]]
 
