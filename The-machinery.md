@@ -1,4 +1,7 @@
-* What are the mechanics, rules and economies you’re basing your project around? What are the larger meta-structures?
+## Mechanics and Rules
+The mechanics of our game Friend in me are moving the character forwards and backwards whilst also using the jump to avoid on coming building, signs etc.
+
+The rules of the game a very simple avoid the obstacles any way you like whilst progressing through the levels. We as a team haven't thought in depth about economies but something which could be added is lives for the player or someway of continuing after failure.   
 
 * Comprehensively detail these core mechanics and features of your game individually (separate the Power Pellets, Ghosts and Cherries!), and cross link them to one another. 
 
