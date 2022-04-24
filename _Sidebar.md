@@ -8,6 +8,8 @@
 
 ### [[Genres]]
 
+### [[Visual and Audio Style]]
+
 ### [[Objectives and progress]]
 
 ### [[The brand identity and intended audience]]
@@ -17,8 +19,6 @@
 ### [[The Platform]]
 
 ### [[The schedule]]
-
-### [[Visual and Audio Style]]
 
 ### [[The Team]]
 
