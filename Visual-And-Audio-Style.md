@@ -1,0 +1,13 @@
+Visual and Audio Style - What is the “look and feel” of the game? How does this support the desired player’s experience? What concept art or reference art can you show to give the feel of the game?
+
+Visual Style
+
+# Audio Style
+The game's soundtrack will feel upbeat and wondrous with a 90/00 aesthetic. The 90’s/early 2000s were a considerable time for hip hop, funk, etc. As this is the time period for our game, there will be subtle elements of funk in the game's music. These elements might include funky bassline, lower pitch instrumentals, or syncopated rhythms.
+The music will change depending on the level/events in the level. For example, the music is upbeat and quick while on a highway, or the music will slow down and gets a little quieter when travelling through a tunnel. We will have higher intensity and lower intensity level loops so that we’re able to fade between depending on the gameplay.
+We want the player to feel that their skills directly affect the gameplay, and this should extend to the audio. As the game gradually gets more challenging, as they get better at the game, this increase in difficulty should be directly comparable to the complexity and feel of the music.
+
+The will be a lot of diegetic sound effects used in our game as warnings for the player to avoid certain obstacles or for them to prepare them for a certain kind of platforming. These should fit within our audio feel; however, they should be distinct enough for players to know that they’re not just atmospheric or part of the game's soundtrack.  
+
+
+WIP
