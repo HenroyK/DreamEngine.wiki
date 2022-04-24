@@ -1,5 +1,6 @@
 # Visual Style
-Friend in Me has a low poly colourful, whimsical aesthetic. Imagined aspects of the game outside of the “real world” will be rendered in 2D, juxtaposed to the 3D low poly models. We are creating a distinction to communicate the illusionary nature of the fantastical elements of the game to the players. 
+Friend in Me has a low poly colourful, whimsical aesthetic. Imagined aspects of the game outside of the “real world” will be rendered in 2D, juxtaposed to the 3D low poly models. We are creating a distinction to communicate the illusionary nature of the fantastical elements of the game to the players.
+While the main focus of Friend in Me is for the player to have fun, represented in our aesthetics, there’s also a nostalgic intimate quality in our narrative. This duality will be present in the design choices made.  
 
 [Our concept art can be found here.](https://github.com/HenroyK/DreamEngine/wiki/Concept-art-and-visual-reference)
 
