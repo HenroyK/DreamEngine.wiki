@@ -1,25 +1,25 @@
 # Navigation Bar
 
-## [[Home]]
+### [[Home]]
 
-## [[Concept art and visual reference]]
+### [[Concept art and visual reference]]
 
-## [[Concept statement]]
+### [[Concept statement]]
 
-## [[Genres]]
+### [[Genres]]
 
-## [[Objectives and progress]]
+### [[Objectives and progress]]
 
-## [[The brand identity and intended audience]]
+### [[The brand identity and intended audience]]
 
-## [[The machinery]]
+### [[The machinery]]
 
-## [[The Platform]]
+### [[The Platform]]
 
-## [[The schedule]]
+### [[The schedule]]
 
-[[Visual and Audio Style]]
+### [[Visual and Audio Style]]
 
-[[The Team]]
+### [[The Team]]
 
-[[Technical (Process) Documentation]]
+### [[Technical (Process) Documentation]]
