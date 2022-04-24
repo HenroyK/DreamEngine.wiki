@@ -1,7 +1,3 @@
-Visual and Audio Style - What is the “look and feel” of the game? How does this support the desired player’s experience? What concept art or reference art can you show to give the feel of the game?
-
-Visual Style
-
 # Audio Style
 The game's soundtrack will feel upbeat and wondrous with a 90/00 aesthetic. The 90’s/early 2000s were a considerable time for hip hop, funk, etc. As this is the time period for our game, there will be subtle elements of funk in the game's music. These elements might include funky bassline, lower pitch instrumentals, or syncopated rhythms.
 The music will change depending on the level/events in the level. For example, the music is upbeat and quick while on a highway, or the music will slow down and gets a little quieter when travelling through a tunnel. We will have higher intensity and lower intensity level loops so that we’re able to fade between depending on the gameplay.
