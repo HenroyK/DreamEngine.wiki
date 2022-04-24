@@ -4,6 +4,8 @@ Contact information:
  
 Ainslie Holland: ainslieholland@gmail.com Creative Director / Artist
 
+Graphic design, creating 2d assets and facilitating communication between internal teams.
+
 Thomas McDonald: tmcd0683@gmail.com Animator / Artist
 
 Creating, animating and rigging models in 3d mainly using Autodesk Maya and Blender.
