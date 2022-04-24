@@ -2,7 +2,7 @@
 ## Purpose
 The purpose of this section is to provide an overview of the technical and process standards of the project.
 ## Scope
-(of game)
+To deliver a 5-10 minute game experience with multiple stages linked by still image cutscenes to develop the games story.
 ## Technical challenges
 (demonstration focused, 1-5 minutes play)
 # Tech Design
