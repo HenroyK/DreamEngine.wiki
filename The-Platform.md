@@ -1,8 +1,13 @@
-* What delivery platform do you propose (web, mobile, PC, etc) and why?
+The primary platform that the game will be played on is on PC with keyboard controls. 
+This platform has been chosen because it allows for ease of development and distribution.
 
-Pc is a definite confirmation for the platforms but we are looking at adding mobile if time allows.
+If the project goes smoothly, the team will add mobile support.
 
 
-* Why is your project uniquely suited to this/these platform/s
-       * Research this component and provide a brief, evidence-based argument to support your platform selection
+_* What delivery platform do you propose (web, mobile, PC, etc) and why?
+
+_PC is a definite confirmation for the platforms but we are looking at adding mobile if time allows.
+
+_* Why is your project uniquely suited to this/these platform/s
+       _* Research this component and provide a brief, evidence-based argument to support your platform selection
 
