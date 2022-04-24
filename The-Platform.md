@@ -3,11 +3,11 @@ This platform has been chosen because it allows for ease of development and dist
 
 If the project goes smoothly, the team will add mobile support.
 
-
+<!---
 _* What delivery platform do you propose (web, mobile, PC, etc) and why?
 
 _PC is a definite confirmation for the platforms but we are looking at adding mobile if time allows.
 
 _* Why is your project uniquely suited to this/these platform/s
        _* Research this component and provide a brief, evidence-based argument to support your platform selection
-
+--->
