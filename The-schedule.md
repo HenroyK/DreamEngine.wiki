@@ -1,9 +1,22 @@
-* Detailed schedule broken down into tasks, milestones, deliverables and dependencies across the remaining weeks of Semester
+# The schedule
+For the schedule our group has been mainly using Trello for scheduling tasks and deadlines
+### [Trello (Software team)](https://trello.com/b/PAutgiyF/software-team-game-collab-project-2022)
+### [Trello (Whole team)](https://trello.com/b/h02v2y2N/game-project-2022)
 
-The wiki may also include pages for additional or archival project reference / details, such as:
+# Narrative: 
+https://docs.google.com/document/d/1fE2eS-cb8KdWQqs97sswTSO-KPD8lHQ_/edit
 
-* Narrative: synopsis / back-story / characters / settings
 * Paper design of game-play mechanics
-* Draft level design
+
+# Draft level design
+
+![](https://cdn.discordapp.com/attachments/899893664887758884/966160619160088696/Concept.png) 
+
+![](https://cdn.discordapp.com/attachments/899893664887758884/966917646614417418/running_concept4.png)
+
+![image](https://user-images.githubusercontent.com/62001153/164967367-f8254e8b-531a-446f-9bc3-b0e05a1a9f12.png)
+
+![image](https://user-images.githubusercontent.com/62001153/164967406-f631b93d-5b28-4ac0-a168-9b0e2b97484a.png)
+
 * Functional specification of key features
-* Concept art and visual reference
+
