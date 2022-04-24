@@ -1,4 +1,5 @@
 # Visual Style
+Friend in Me has a low poly colourful, whimsical aesthetic. Imagined aspects of the game outside of the “real world” will be rendered in 2D, juxtaposed to the 3D low poly models. We are creating a distinction to communicate the illusionary nature of the fantastical elements of the game to the players. 
 [Our concept art can be found here.](https://github.com/HenroyK/DreamEngine/wiki/Concept-art-and-visual-reference)
 
 # Audio Style
@@ -7,6 +8,3 @@ The music will change depending on the level/events in the level. For example, t
 We want the player to feel that their skills directly affect the gameplay, and this should extend to the audio. As the game gradually gets more challenging, as they get better at the game, this increase in difficulty should be directly comparable to the complexity and feel of the music.
 
 The will be a lot of diegetic sound effects used in our game as warnings for the player to avoid certain obstacles or for them to prepare them for a certain kind of platforming. These should fit within our audio feel; however, they should be distinct enough for players to know that they’re not just atmospheric or part of the game's soundtrack.  
-
-
-WIP
