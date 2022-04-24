@@ -1,12 +1,12 @@
 # [[Home]]
 
+# [[Concept art and visual refernce]]
+
 # [[Concept statement]]
 
 # [[Genres]]
 
 # [[Objectives and progress]]
-
-# [[Technical (Process) Documentation]]
 
 # [[The brand identity and intended audience]]
 
@@ -16,6 +16,8 @@
 
 # [[The schedule]]
 
+# [[Visual and Audio Style]]
+
 # [[The Team]]
 
-# [[Visual and Audio Style]]
+# [[Technical (Process) Documentation]]
