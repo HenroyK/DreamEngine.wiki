@@ -1,5 +1,6 @@
 # Visual Style
 Friend in Me has a low poly colourful, whimsical aesthetic. Imagined aspects of the game outside of the “real world” will be rendered in 2D, juxtaposed to the 3D low poly models. We are creating a distinction to communicate the illusionary nature of the fantastical elements of the game to the players. 
+
 [Our concept art can be found here.](https://github.com/HenroyK/DreamEngine/wiki/Concept-art-and-visual-reference)
 
 # Audio Style
