@@ -29,8 +29,7 @@ some stats that support our market
 https://www.statista.com/statistics/189582/age-of-us-video-game-players/  
 
 71% of video game players play casual games. 53% play action games while 48% play shooter games.   
-Entertainment Software Association. (2020 July). Essential Facts About the Computer and Video  
-Game Industry 2020. Retrieved from ESA.  
+Entertainment Software Association. (2020 July). Essential Facts About the Computer and Video Game Industry 2020. Retrieved from ESA.  
 
 In a survey, players said that simple gameplay is the most important factor for them, with a total score of 2.59. Other important considerations were fast performance (2.62), ability to play offline (2.48), and having an interesting storyline (2.47).   
 Limelight Networks. (2020). The State of Online Gaming 2020. Retrieved from Limelight Networks.  
