@@ -10,6 +10,7 @@ The game should be understandable on how to play at first glance or within the f
 # Tech Design
 ## Design patterns
 Factory for objects ("timeline")
+
 Publisher-Subscribe for changing similar values (time, speed, etc.)
 # Coding standards
 Camel case is to be used for variable names. E.g. foo, bar, fooBar, barFoo
