@@ -9,7 +9,8 @@ As the game is demonstration focused, it should be able to reset when left idle.
 The game should be understandable on how to play at first glance or within the first minute of play.
 # Tech Design
 ## Design patterns
-(any common design pattern? factory for obstacles maybe?)
+Factory for objects ("timeline")
+Publisher-Subscribe for changing similar values (time, speed, etc.)
 # Coding standards
 Camel case is to be used for variable names. E.g. foo, bar, fooBar, barFoo
 
