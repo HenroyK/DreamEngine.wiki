@@ -26,7 +26,7 @@ Programming and the Unity platform.
 
 Henry Kavadias-Barnes: bkyrneh@gmail.com Lead Programmer
 
-Programmer, Unity game engine setup, and GitHub repository Managemener
+Programmer, Unity game engine setup, and GitHub repository Manager
 
 Kelvin Fu: 102094254@student.swin.edu.au Programmer
 
