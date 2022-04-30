@@ -26,7 +26,7 @@ Curly brackets are on separate lines.
 ## Game engine
 The game is created using Unity 2021.2.8 for PC.
 ## Audio
-### [Fmod](https://www.fmod.com/unity)
+### Unity inbuilt audio
 # Schedule
 ## Backlog
 ### [Trello (Software team)](https://trello.com/b/PAutgiyF/software-team-game-collab-project-2022)
