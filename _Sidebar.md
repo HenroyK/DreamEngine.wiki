@@ -22,4 +22,6 @@
 
 ### [[The Team]]
 
-### [[Technical (Process) Documentation]]
+### [[Technical Documentation]]
+
+### [[Process Documentation]]
