@@ -15,3 +15,4 @@ Where possible a new branch is created for each feature that needs to be worked 
 ### Discord
 The primary method of communication between team members is Discord. There is a group for the team as a whole and the software team itself to use.
 ### Meetings
+The team has 2 meetings each week, one with just the programming team and one with the games team. The meeting with the programming team is used to review code and plan work allocation, although code review may happen outside of this meeting. The other meeting is used primarily to communicate with the games team about requirements and features, and to demonstrate the state of the game. This meeting is also used to generally coordinate the whole team or collaboratively complete paperwork.
