@@ -14,3 +14,4 @@ Where possible a new branch is created for each feature that needs to be worked 
 ## Communication
 ### Discord
 The primary method of communication between team members is Discord. There is a group for the team as a whole and the software team itself to use.
+### Meetings
