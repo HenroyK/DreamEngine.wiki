@@ -2,23 +2,23 @@
 
 ### [[Home]]
 
-### [[Concept art and visual reference]]
+### [[Concept Art and Visual Reference]]
 
-### [[Concept statement]]
+### [[Concept Statement]]
 
 ### [[Genres]]
 
 ### [[Visual and Audio Style]]
 
-### [[Objectives and progress]]
+### [[Objectives and Progress]]
 
-### [[The brand identity and intended audience]]
+### [[The Brand Identity and Intended Audience]]
 
-### [[The machinery]]
+### [[The Machinery]]
 
 ### [[The Platform]]
 
-### [[The schedule]]
+### [[The Schedule]]
 
 ### [[The Team]]
 
