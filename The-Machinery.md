@@ -11,3 +11,4 @@
 | Situational Environment Obstacles| Situational obstacles, e.g. gust of wind, hail, wet concrete. Interactions differ based on which obstacle, such as sinking into the concrete. |
 | Action Environment Obstacles | Obstacles that have an immediate action when interacting with them, e.g. bouncing off a store’s awnings, the imaginary friend will immediately jump when connecting with it, without player input. |
 | Power-up | A normal death without any ‘power-up’ will return to the last checkpoint. However, if the player collects this power-up, they will be saved from one death. The placement of these power-ups will be in a harder segment of the level, making the player risk dying for a reward, rather than just sticking to the path of least resistance.|
+## Gameplay Loop
