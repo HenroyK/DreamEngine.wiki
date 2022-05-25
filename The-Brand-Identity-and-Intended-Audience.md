@@ -37,5 +37,11 @@ Entertainment Software Association. (2020 July). Essential Facts About the Compu
 In a survey, players said that simple gameplay is the most important factor, with a total score of 2.59. Other important considerations were fast performance (2.62), the ability to play offline (2.48), and having an interesting storyline (2.47).   
 Limelight Networks. (2020). The State of Online Gaming 2020. Retrieved from Limelight Networks.  
 
+## Brand Identity 
+### Brand Imagery 
+![image](https://user-images.githubusercontent.com/59614155/170295313-8cc5bd05-4ace-418f-a2a2-128af4078975.png)
+
+### Brand Voice
+Brand Voice should match our game
 
 
