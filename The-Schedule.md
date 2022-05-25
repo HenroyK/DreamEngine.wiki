@@ -1,12 +1,12 @@
-# The schedule
-For the schedule our group has been mainly using Trello for scheduling tasks and deadlines
+# The Schedule
+For the schedule, our group has been mainly using Trello for scheduling tasks and deadlines
 ### [Trello (Software team)](https://trello.com/b/PAutgiyF/software-team-game-collab-project-2022)
 ### [Trello (Whole team)](https://trello.com/b/h02v2y2N/game-project-2022)
 
 # Narrative 
 https://docs.google.com/document/d/1fE2eS-cb8KdWQqs97sswTSO-KPD8lHQ_/edit
 
-# Draft level design
+# Draft Level Design
 
 ![](https://cdn.discordapp.com/attachments/899893664887758884/966160619160088696/Concept.png) 
 
