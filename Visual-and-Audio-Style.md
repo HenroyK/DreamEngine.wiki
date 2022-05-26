@@ -14,4 +14,5 @@ We want the player to feel that their skills directly affect the gameplay, and t
 The will be a lot of diegetic sound effects used in our game as warnings for the player to avoid certain obstacles or for them to prepare them for a certain kind of platforming. These should fit within our audio feel; however, they should be distinct enough for players to know that they’re not just atmospheric or part of the game's soundtrack.  
 
 
+# Audio Style References 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/QIdz5zWSbYU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
