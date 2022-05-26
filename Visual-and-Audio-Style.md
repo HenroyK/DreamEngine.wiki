@@ -3,6 +3,8 @@ Friend in Me has a low poly colourful, whimsical aesthetic. Imagined aspects of 
 While the main focus of Friend in Me is for the player to have fun, represented in our aesthetics, there’s also a nostalgic intimate quality in our narrative. This duality will be present in the design choices made.  
 
 [Our concept art can be found here.](https://github.com/HenroyK/DreamEngine/wiki/Concept-art-and-visual-reference)
+![image](https://user-images.githubusercontent.com/59614155/170518967-96888a5a-33e0-48fe-a3a7-f51cf461b8ee.png)
+
 
 # Audio Style
 The game's soundtrack will feel upbeat and wondrous with a 90/00 aesthetic. The 90’s/early 2000s were a considerable time for hip hop, funk, etc. As this is the time period for our game, there will be subtle elements of funk in the game's music. These elements might include funky bassline, lower pitch instrumentals, or syncopated rhythms.
