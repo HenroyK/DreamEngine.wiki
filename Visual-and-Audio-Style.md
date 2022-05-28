@@ -15,4 +15,7 @@ The will be a lot of diegetic sound effects used in our game as warnings for the
 
 ### Audio Style References 
 
-    https://user-images.githubusercontent.com/59614155/170829569-30ef9f8d-915a-4ca4-8cf6-0c6390ea6f18.mp4
+<video src="https://user-images.githubusercontent.com/169707/126715420-991ad821-9ac8-4b66-b79e-e0966e0f3a89.mp4" controls="controls" style="max-width: 730px;">
+</video>
+
+Uploading Comp 1_1.mp4…
