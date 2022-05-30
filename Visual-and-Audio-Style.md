@@ -9,7 +9,8 @@ While the main focus of Friend in Me is for the player to have fun, represented 
 ## Architecture
 ## Overview
 paragraph on building/city choices
-mood board of references 
+![enviromentdeisgn](https://user-images.githubusercontent.com/59614155/171029505-e58d2d58-00ef-4a32-b935-64e912791cf8.jpg)
+
 very basic building sketches
 
 # Audio Style
