@@ -1,4 +1,3 @@
-(write about how we and the team work together)
 # Overview
 ## Purpose
 The purpose of this section is to provide an overview of the process standards of the project.
