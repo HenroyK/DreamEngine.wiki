@@ -40,19 +40,19 @@ https://user-images.githubusercontent.com/59614155/170830007-9339256e-f29f-46e1-
 
 **[00:30](https://youtu.be/QIdz5zWSbYU?t=30) - Unpacking - Child's Play - This level of unpacking is set in the same time period and has a child protagonist for this level, making it a good comparison for our game. The sense of emotion here, from its nostalgic dreamy ambience, is really important for us to capture.**
 
-**[00:43](https://youtu.be/QIdz5zWSbYU?t=43) - FEZ - Legend - AISODHOSIDHAIOSDH ASDIOAS**
+**[00:44](https://youtu.be/QIdz5zWSbYU?t=44) - FEZ - Legend - AISODHOSIDHAIOSDH ASDIOAS**
 
-**[00:58](https://youtu.be/QIdz5zWSbYU?t=58) - Andy Poland - Y.D.K.J Theme - Captures the funk elements and upbeat nature the game’s music should have, this would need to be combined with the more nostalgic intimate quality we’re looking to achieve.**
+**[00:59](https://youtu.be/QIdz5zWSbYU?t=59) - Andy Poland - Y.D.K.J Theme - Captures the funk elements and upbeat nature the game’s music should have, this would need to be combined with the more nostalgic intimate quality we’re looking to achieve.**
 
-**[01:13](https://youtu.be/QIdz5zWSbYU?t=73) - PaRappa The Rapper - Stage 1 - AISODHOSIDHAIOSDH ASDIOAS**
+**[01:14](https://youtu.be/QIdz5zWSbYU?t=74) - PaRappa The Rapper - Stage 1 - AISODHOSIDHAIOSDH ASDIOAS**
 
-**[01:28](https://youtu.be/QIdz5zWSbYU?t=88) - Burnout 3 OST - Ozone - AISODHOSIDHAIOSDH ASDIOAS**
+**[01:29](https://youtu.be/QIdz5zWSbYU?t=89) - Burnout 3 OST - Ozone - AISODHOSIDHAIOSDH ASDIOAS**
 
-**[01:42](https://youtu.be/QIdz5zWSbYU?t=102) - Chromatics - Tick Of The Clock - AISODHOSIDHAIOSDH ASDIOAS**
+**[01:43](https://youtu.be/QIdz5zWSbYU?t=103) - Chromatics - Tick Of The Clock - AISODHOSIDHAIOSDH ASDIOAS**
 
-**[01:56](https://youtu.be/QIdz5zWSbYU?t=116) - Louie Zong - Speed Up - This is a good example of how the level loop would become more complex and intense as the level progresses, in turn getting more difficult for the player**
+**[01:57](https://youtu.be/QIdz5zWSbYU?t=117) - Louie Zong - Speed Up - This is a good example of how the level loop would become more complex and intense as the level progresses, in turn getting more difficult for the player**
 
-**[02:11](https://youtu.be/QIdz5zWSbYU?t=131) - Monster Seeking Monster - Chat Music 4 - AISODHOSIDHAIOSDH ASDIOAS**
+**[02:12](https://youtu.be/QIdz5zWSbYU?t=132) - Monster Seeking Monster - Chat Music 4 - AISODHOSIDHAIOSDH ASDIOAS**
 
 
 
