@@ -1,27 +1,31 @@
 # Visual Style
-## Overview
+### Aesthetics Overview
 
 Friend in Me has a **low poly colourful, whimsical aesthetic**. Imagined aspects of the game outside of the “real world” will be rendered in 2D, juxtaposed to the 3D low poly models that make up our cluttered cityscape environment. These models will be cell-shaded, creating enough juxtaposition from the imagined elements while still fitting within the aesthetic. We are building this distinction to communicate the illusionary nature of the game to the players, distinguishing what is real or not. The imagery nature of the 2D sprites will be strengthened with the spites being textured and childlike. These assets, when animated, should feel alive with wiggly hand-drawn animation. 
 The colour palette should be saturated, colourful and warm, but not garish and still realistically within the context of the physical environment. 
 Friend in Me has a side-on perspective combined with a shallow depth of field, allowing the environment to have depth, the focus changing depending on where they are in the environment. This should mimic the focusing of someone’s eyes, specifically our child protagonists.
 The typefaces should be simplistic and easily readable, especially for dialogue and sound effect subtitles. 
 While the main focus of Friend in Me is for the player to have fun, as represented in our aesthetics, there’s also a nostalgic intimate quality in our narrative. This duality will be present in the design choices, with the narrative story beats represented by the environment. 
-
+### Aesthetics  Moodboard
 ![image](https://user-images.githubusercontent.com/59614155/170518967-96888a5a-33e0-48fe-a3a7-f51cf461b8ee.png)
+
 ## Concept Art
 [Our concept art can be found here.](https://github.com/HenroyK/DreamEngine/wiki/Concept-art-and-visual-reference)
+
 ## Architecture
-### Overview
+### Architecture Overview
 As a platformer, our architectural and environmental choices are incredibly important. While our game isn’t explicitly set anywhere, our environmental decisions are inspired by northeastern American architecture found in cities like Boston and New York State. The level design extends from medium-density housing to cityscapes depending on progression, allowing for a wide range of intractability. This interaction shouldn’t be limited to the actions of an average human, pushing the limits of a child's imagination on how the player can transverse the level, not being constrained by reality.   
 
+### Architecture Moodboard
 ![enviromentdeisgn](https://user-images.githubusercontent.com/59614155/171029505-e58d2d58-00ef-4a32-b935-64e912791cf8.jpg)
 
 # Audio Style
-## Overview
+### Soundtrack Overview
 The game's soundtrack will feel upbeat and wondrous with a 90/00 aesthetic. The 90’s/early 2000s were a considerable time for hip hop, funk, etc. As this is the time period for our game, there will be subtle elements of funk in the game's music. These elements might include funky bassline, lower pitch instrumentals, or syncopated rhythms.
 The music will change depending on the level/events in the level. For example, the music is upbeat and quick while on a highway, or the music will slow down and gets a little quieter when travelling through a tunnel. We will have higher intensity and lower intensity level loops so that we’re able to fade between depending on the gameplay.
 We want the player to feel that their skills directly affect the gameplay, and this should extend to the audio. As the game gradually gets more challenging, as they get better at the game, this increase in difficulty should be directly comparable to the complexity and feel of the music.
 
+### Sound Effect Overview
 The will be a lot of diegetic sound effects used in our game as warnings for the player to avoid certain obstacles or for them to prepare them for a certain kind of platforming. These should fit within our audio feel; however, they should be distinct enough for players to know that they’re not just atmospheric or part of the game's soundtrack.  
 
 ## Audio Style References 
