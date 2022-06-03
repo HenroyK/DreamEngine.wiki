@@ -34,35 +34,16 @@ https://user-images.githubusercontent.com/59614155/170830007-9339256e-f29f-46e1-
 ### Youtube Link
 [![Friend In Me Audio Style References](https://youtube-md.vercel.app/QIdz5zWSbYU/640/360)](https://www.youtube.com/watch?v=QIdz5zWSbYU)
 
-### Audio Style References Rational
+### Audio Style References Timestamps
 **[00:00](https://youtu.be/QIdz5zWSbYU) - Sonic R - Options Screen**
-<br> Context
-
-**[00:15](https://youtu.be/QIdz5zWSbYU?t=15) - Louie Zong - latchkey cats**
-<br> Context
-
-**[00:30](https://youtu.be/QIdz5zWSbYU?t=30) - Unpacking - Child's Play** 
-<br> This level of unpacking is set in the same time period and has a child protagonist for this level, making it a good comparison for our game. The sense of emotion here, from its nostalgic dreamy ambience, is really important for us to capture.
-
-**[00:44](https://youtu.be/QIdz5zWSbYU?t=44) - FEZ - Legend**
-<br> Context
-
-**[00:59](https://youtu.be/QIdz5zWSbYU?t=59) - Andy Poland - Y.D.K.J Theme** 
-<br> Captures the funk elements and upbeat nature the game’s music should have, this would need to be combined with the more nostalgic intimate quality we’re looking to achieve.**
-
-**[01:14](https://youtu.be/QIdz5zWSbYU?t=74) - PaRappa The Rapper - Stage 1**
-<br> Context
-
-**[01:29](https://youtu.be/QIdz5zWSbYU?t=89) - Burnout 3 OST - Ozone**
-<br> Context
-
-**[01:43](https://youtu.be/QIdz5zWSbYU?t=103) - Chromatics - Tick Of The Clock -**
-<br> Context
-
-**[01:57](https://youtu.be/QIdz5zWSbYU?t=117) - Louie Zong - Speed Up**
-<br> This is a good example of how the level loop would become more complex and intense as the level progresses, in turn getting more difficult for the player
-
-**[02:12](https://youtu.be/QIdz5zWSbYU?t=132) - Monster Seeking Monster - Chat Music 4**
-<br> Context
+<br>**[00:15](https://youtu.be/QIdz5zWSbYU?t=15) - Louie Zong - latchkey cats**
+<br>**[00:30](https://youtu.be/QIdz5zWSbYU?t=30) - Unpacking - Child's Play** 
+<br>**[00:44](https://youtu.be/QIdz5zWSbYU?t=44) - FEZ - Legend**
+<br>**[00:59](https://youtu.be/QIdz5zWSbYU?t=59) - Andy Poland - Y.D.K.J Theme** 
+<br>**[01:14](https://youtu.be/QIdz5zWSbYU?t=74) - PaRappa The Rapper - Stage 1**
+<br>**[01:29](https://youtu.be/QIdz5zWSbYU?t=89) - Burnout 3 OST - Ozone**
+<br>**[01:43](https://youtu.be/QIdz5zWSbYU?t=103) - Chromatics - Tick Of The Clock -**
+<br>**[01:57](https://youtu.be/QIdz5zWSbYU?t=117) - Louie Zong - Speed Up**
+<br>**[02:12](https://youtu.be/QIdz5zWSbYU?t=132) - Monster Seeking Monster - Chat Music 4**
 
 
