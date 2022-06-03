@@ -1,33 +1,49 @@
+## Contact information:
 
+**Venkatesh Aravendan (V)**
+<br>Producer
+<br>[venki.aravendan@gmail.com](mailto:venki.aravendan@gmail.com)
 
-Contact information:
- 
-Ainslie Holland: ainslieholland@gmail.com Creative Director / Artist
+**Nathan Edwards (Sky)**
+<br>Lead Writer 
+<br>n.halo@hotmail.com
 
-Graphic design, creating 2d assets and facilitating communication between internal teams.
+**Kelvin Fu**
+<br>Programmer
+<br>102094254@student.swin.edu.au
+<br>Programming and the Unity platform.
 
-Thomas McDonald: tmcd0683@gmail.com Animator / Artist
+**Ainslie Holland**
+<br>Creative Director / Artist
+<br>ainslieholland@gmail.com 
+<br>Graphic design, creating 2d assets and facilitating communication between internal teams.
 
-Creating, animating and rigging models in 3d mainly using Autodesk Maya and Blender.
+**Henry Kavadias-Barnes**
+<br>Lead Programmer
+<br>bkyrneh@gmail.com
+<br>Programmer, Unity game engine setup, and GitHub repository Manager.
 
-Venkatesh Aravendan (V): venki.aravendan@gmail.com
+**Heath Legg**
+<br>Programmer
+<br>heathlegg11@gmail.com
+<br>Programming and the Unity platform.
 
-Andrew Ogilvie (Ogz): a.nateogz2041@gmail.com
+**Thomas McDonald**
+<br>Animator / Artist
+<br>[tmcd0683@gmail.com](mailto:tmcd0683@gmail.com)
+<br>Creating, animating and rigging models in 3d mainly using Autodesk Maya and Blender.
 
-Nathan Edwards (Sky): n.halo@hotmail.com
+**Lucas O'Connor**
+<br>Lead Designer
+<br>102102115@student.swin.edu.au
 
-Alec Stewart: stewart.aw99@gmail.com 
+**Andrew Ogilvie (Ogz)**
+<br>Narrative Writer
+<br>[a.nateogz2041@gmail.com](mailto:a.nateogz2041@gmail.com)
 
-Lucas O'Connor: 102102115@student.swin.edu.au
+**Alec Stewart**
+<br>Designer 
+<br>stewart.aw99@gmail.com
+<br> Character and aesthetic focus. 
 
-Heath Legg: heathlegg11@gmail.com Programmer
-
-Programming and the Unity platform.
-
-Henry Kavadias-Barnes: bkyrneh@gmail.com Lead Programmer
-
-Programmer, Unity game engine setup, and GitHub repository Manager
-
-Kelvin Fu: 102094254@student.swin.edu.au Programmer
-
-Programming and the Unity platform.
+_In alphabetical order by last name_
