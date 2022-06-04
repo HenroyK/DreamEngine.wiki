@@ -34,10 +34,6 @@ The game's soundtrack will feel upbeat and wondrous with a 90/00 aesthetic. The 
 The music will change depending on the level/events in the level. For example, the music is upbeat and quick while on a highway, or the music will slow down and gets a little quieter when travelling through a tunnel. We will have higher intensity and lower intensity level loops so that we’re able to fade between depending on the gameplay.
 We want the player to feel that their skills directly affect the gameplay, and this should extend to the audio. As the game gradually gets more challenging, as they get better at the game, this increase in difficulty should be directly comparable to the complexity and feel of the music.
 
-### Sound Effect Overview
-The will be a lot of diegetic sound effects used in our game as warnings for the player to avoid certain obstacles or for them to prepare them for a certain kind of platforming. These should fit within our audio feel; however, they should be distinct enough for players to know that they’re not just atmospheric or part of the game's soundtrack.  
-
-## Audio Style References 
 ### GitHub Video File
 https://user-images.githubusercontent.com/59614155/170830007-9339256e-f29f-46e1-bc1f-da8c12c8b276.mp4# 
 ### Youtube Link
@@ -65,3 +61,30 @@ https://user-images.githubusercontent.com/59614155/170830007-9339256e-f29f-46e1-
 <br>**[02:12](https://youtu.be/QIdz5zWSbYU?t=132) - Monster Seeking Monster - Chat Music 4**
 <br> A great use of an OST with funk undertones compelling the player to have fun. The claps being synchronised with the music is a compelling way to combine sound effects to the music, that we should try implementing - if scope allows.
 
+## Sound Effects 
+### Sound Effect Overview
+The sound effects in our game should also fit the previously mentioned aesthetic quality of our audio design. The will be a lot of diegetic sound effects used in our game as warnings for the player to avoid certain obstacles or for them to prepare them for a certain kind of platforming. These should fit within our audio feel; however, they should be distinct enough for players to know that they’re not just atmospheric or part of the game's soundtrack.  
+### Sound Effect References
+[![Friend In Me Sound Effect References](https://youtube-md.vercel.app/7-qB33LWwFM/640/360)](https://www.youtube.com/watch?v=7-qB33LWwFM)
+
+### Sound Effect References Timestamps
+
+**[00:00](https://www.youtube.com/watch?v=7-qB33LWwFM&t=0s) - Unpacking**
+* Diegetic background noise, e.g. birds, school bell, rather than just noises as actions happen.
+* Each item has an individual noise that brings character to each player's interaction.
+* The sound effects are very clearly distinguished from the soundtrack.
+* The layering of sound effects all happening at different times creates an environment that feels tangible. 
+
+**[00:31](https://www.youtube.com/watch?v=7-qB33LWwFM&t=31s) - Super Mario Odyssey**
+* Sound effects to distinguish different interactions are happening, signalling to the player.
+* An excellent reference for city noises such as the clanking of fire escapes or the volume of footsteps on a road’s surface. 
+* Sound effects are comparable to our interactions, e.g. bouncing on cars and traversing rooftops.
+
+**[01:05](https://www.youtube.com/watch?v=7-qB33LWwFM&t=65s) - Jet Set Radio**
+* Bolder than the other examples, more focused on the playful interactions of our game. 
+* More examples of city and industrial interactions. 
+* Vocal affirmations that the player is doing well. 
+
+**[01:46](https://www.youtube.com/watch?v=7-qB33LWwFM&t=106s) - PANORAMICAL**
+* This reference is more focused on the emotional quality of our game and how we use sound effects to invoke emotions. 
+* These chimes or the slow piano can represent nostalgia; we will use our side effects to enhance the emotional appeal to our players, not just for interactions. 
