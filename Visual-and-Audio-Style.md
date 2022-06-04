@@ -36,14 +36,23 @@ https://user-images.githubusercontent.com/59614155/170830007-9339256e-f29f-46e1-
 
 ### Audio Style References Timestamps
 **[00:00](https://youtu.be/QIdz5zWSbYU) - Sonic R - Options Screen**
-<br>**[00:15](https://youtu.be/QIdz5zWSbYU?t=15) - Louie Zong - latchkey cats**
+<br> A key element of funk is its solid baseline, with a distinctive groove to it; this is a great example of how we will use its characteristics in otherwise contemporary music.  
+**[00:15](https://youtu.be/QIdz5zWSbYU?t=15) - Louie Zong - latchkey cats**
+<br> While this is a lower BPM and energy than the audio style we're looking to achieve, it's important to use this as an example of how to build the atmosphere in our game.
 <br>**[00:30](https://youtu.be/QIdz5zWSbYU?t=30) - Unpacking - Child's Play** 
+<br> This level of unpacking is set in the same time period and has a child protagonist for this level, making it a good comparison for our game. From its nostalgic, dreamy ambience, the sense of emotion here is important for us to capture. 
 <br>**[00:44](https://youtu.be/QIdz5zWSbYU?t=44) - FEZ - Legend**
+<br> Another example of the nostalgic ambience we're aiming for; this is done by the use of a higher key and synths with a really long duration.
 <br>**[00:59](https://youtu.be/QIdz5zWSbYU?t=59) - Andy Poland - Y.D.K.J Theme** 
+<br> Captures the funk elements and upbeat nature the game’s music will have. This will be combined with the more nostalgic intimate quality we’re looking to achieve. 
 <br>**[01:14](https://youtu.be/QIdz5zWSbYU?t=74) - PaRappa The Rapper - Stage 1**
+<br> Parappa The Rapper has an incredibly strong look and feel of the same time period we're aiming for. As such, we will use their aesthetic auditory choices as a strong reference. 
 <br>**[01:29](https://youtu.be/QIdz5zWSbYU?t=89) - Burnout 3 OST - Ozone**
+<br> Racing games, like platformers, are about getting the player to move forward and making them intrinsically motivated towards their goal - our music should do this. 
 <br>**[01:43](https://youtu.be/QIdz5zWSbYU?t=103) - Chromatics - Tick Of The Clock -**
+<br> Like Ozone, the bass-y synth helps motivate the player forward; this energy gets them ready for action. 
 <br>**[01:57](https://youtu.be/QIdz5zWSbYU?t=117) - Louie Zong - Speed Up**
+<br> This is a good example of how the level loop will become more complex and intense as the level progresses; the more complex the music, the more complex the gameplay.
 <br>**[02:12](https://youtu.be/QIdz5zWSbYU?t=132) - Monster Seeking Monster - Chat Music 4**
-
+<br> A great use of an OST with funk undertones compelling the player to have fun. The claps being synchronised with the music is a compelling way to combine sound effects to the music, that we should try implementing - if scope allows.
 
