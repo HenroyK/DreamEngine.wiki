@@ -44,4 +44,11 @@ Limelight Networks. (2020). The State of Online Gaming 2020. Retrieved from Lime
 ### Brand Voice
 Brand Voice should match our game
 
+## Logos
+### Development Team Logo
+<img src="https://media.discordapp.net/attachments/951031312037339136/967685699987963954/logo1.1.png?width=1009&height=676" width="600">
+<br>
+
+### Game Logo
+<img src="https://cdn.discordapp.com/attachments/951031312037339136/967668115850809354/logo6.png" width="400">
 
