@@ -6,6 +6,13 @@ The colour palette should be saturated, colourful and warm, but not garish and s
 Friend in Me has a side-on perspective combined with a shallow depth of field, allowing the environment to have depth, the focus changing depending on where they are in the environment. This should mimic the focusing of someone’s eyes, specifically our child protagonists.
 The typefaces should be simplistic and easily readable, especially for dialogue and sound effect subtitles. 
 While the main focus of Friend in Me is for the player to have fun, as represented in our aesthetics, there’s also a nostalgic intimate quality in our narrative. This duality will be present in the design choices, with the narrative story beats represented by the environment. 
+
+Games with similar aesthetics to ours include:
+* Jet Set Radio Future (2002), SEGA
+* Vector: Parkour Run (2012), NEKKI
+* The Pedestrian (2020), Skookum Arts
+* Sideway: New York (2011), Playbrains
+
 ### Aesthetics  Moodboard
 ![image](https://user-images.githubusercontent.com/59614155/170518967-96888a5a-33e0-48fe-a3a7-f51cf461b8ee.png)
 
@@ -15,6 +22,8 @@ While the main focus of Friend in Me is for the player to have fun, as represent
 ## Architecture
 ### Architecture Overview
 As a platformer, our architectural and environmental choices are incredibly important. While our game isn’t explicitly set anywhere, our environmental decisions are inspired by northeastern American architecture found in cities like Boston and New York State. The level design extends from medium-density housing to cityscapes depending on progression, allowing for a wide range of intractability. This interaction shouldn’t be limited to the actions of an average human, pushing the limits of a child's imagination on how the player can transverse the level, not being constrained by reality.   
+
+While we're specifying what kind of architecture should be present, it shouldn't be all just one type, there should be a mixture of styles present like in a real city.
 
 ### Architecture Moodboard
 ![enviromentdeisgn](https://user-images.githubusercontent.com/59614155/171029505-e58d2d58-00ef-4a32-b935-64e912791cf8.jpg)
