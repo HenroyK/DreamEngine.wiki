@@ -13,36 +13,38 @@ Our target demographic is
 ## Successful Games
 Successful games that have similar elements to ours include:
 
-[Vector](https://play.google.com/store/apps/details?id=com.nekki.vector&hl=en_AU&gl=US)
+**[Vector](https://play.google.com/store/apps/details?id=com.nekki.vector&hl=en_AU&gl=US)**
 
 "An arcade-styled parkour game with the objective being to break free from the cycle as a free runner."
 * Has similar gameplay  
 * 4.4 rating on Google Play  
 * 3.5 million downloads   
 
-[Gone Home](https://store.steampowered.com/app/232430/Gone_Home/)
+**[Gone Home](https://store.steampowered.com/app/232430/Gone_Home/)**
 
 "Gone Home is an interactive exploration simulator. Interrogate every detail of a seemingly normal house to discover the story of the people who live there"
-* Also uses nostalgia and narrative  
+* Also uses nostalgia and narrative as selling points 
 * 12,117 reviews 76% positive    
 
 ## What Our Target Demographic Wants
 
-38% of gamers are in the age range 18-34, more than any other  
-https://www.statista.com/statistics/189582/age-of-us-video-game-players/  
+38% of gamers are in the age range 18-34, more than any other (1). With our game’s main emotional draw being nostalgia, this group is old enough to get immersed in reminiscing about ‘simpler times’. While our game will feel playful and fun to capitalise off of this feeling, it’s also crucial that this extends to our branding - our advertising and the portrayal of our development team should be too.
 
-71% of video game players play casual games. 53% play action games, while 48% play shooter games.   
-Entertainment Software Association. (2020 July). Essential Facts About the Computer and Video Game Industry 2020. Retrieved from ESA.  
+71% of video game players play casual games. 53% play action games, while 48% play shooter games (2). Friend In Me is focused on delivering a casual experience. This shouldn’t be a platformer whose draw is punishing gameplay and permadeath, but rather about reengaging players with what being a kid meant to them, which is usually fun. 
 
-In a survey, players said that simple gameplay is the most important factor, with a total score of 2.59. Other important considerations were fast performance (2.62), the ability to play offline (2.48), and having an interesting storyline (2.47).   
-Limelight Networks. (2020). The State of Online Gaming 2020. Retrieved from Limelight Networks.  
+In a survey, players said that simple gameplay is the most important factor, with a total score of 2.59. Other important considerations were fast performance (2.62), the ability to play offline (2.48), and having an interesting storyline (2.47). (3) Friend In Me capitalised off all these factors; having straightforward controls, an art style that doesn’t require high performing PCs, no requirement for online connection and an engaging storyline relatable to everyone, especially the target audience. 
+
+### References 
+_(1)_ https://www.statista.com/statistics/189582/age-of-us-video-game-players/  
+_(2)_ Entertainment Software Association. (2020 July). Essential Facts About the Computer and Video Game Industry 2020. Retrieved from ESA.
+<br> _(3)_ Limelight Networks. (2020). The State of Online Gaming 2020. Retrieved from Limelight Networks.  
 
 ## Brand Identity 
 ### Brand Imagery 
 ![image](https://user-images.githubusercontent.com/59614155/170295313-8cc5bd05-4ace-418f-a2a2-128af4078975.png)
 
 ### Brand Voice
-Brand Voice should match our game
+Our brand voice should match the rest of our identity, both as a game and development studio. The Friend In Me or Dream Engine voice is positive, playful, and engages with an audience. While nostalgia is a complex emotion, our brand voice should sell it as a way to evoke happiness. By engaging with it, and us, is a method of returning to that childlike joy.
 
 ## Logos
 ### Development Team Logo
