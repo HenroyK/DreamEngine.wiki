@@ -6,5 +6,11 @@ The player character can run alongside the car, on top of passing buildings and 
 distant scenery (e.g. mountains, oceans, far off skyscrapers), switching between these perspectives will
 allow the player to avoid obstacles.
 
+These obstacles sometimes have unique interactions, allowing the player to interact with the environment in particular ways, such as swinging off cranes or bouncing off shop awnings. 
+
+Players will have the chance to collect a power-up if they can collect it without dying. A normal death without this power-up will return to the last checkpoint. However, if the player collects this power-up, they will be saved from one death. The placement of these power-ups will be in a harder segment of the level, making the player risk dying for a reward, rather than just sticking to the path of least resistance.
+
+Player's obstacles will be affected by the narrative of the game, be that in the beginning cutscenes or mid-play conversations - making every level feel individual and immersive.
+
 
 
