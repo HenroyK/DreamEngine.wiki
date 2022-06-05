@@ -1,6 +1,6 @@
 # Visual Style Overview
 The game is low poly with a colourful and bright aesthetic reinforcing the setting. This will evoke the player’s memories of childhood and fantastical daydreams, creating a feeling of nostalgia within the gameplay experience. Imagined elements of the game outside of the “real world” will be rendered in 2D; this will create a distinction to communicate the illusionary nature of the imaginary elements of the game to the players.
-[A more detailed exploration into the aesthetic choices can be found here.](https://github.com/HenroyK/DreamEngine/wiki/Visual-and-Audio-Style)
+<br>[A more detailed exploration into the aesthetic choices and visual style can be found here.](https://github.com/HenroyK/DreamEngine/wiki/Visual-and-Audio-Style)
 
 ## Environment Design
 ### Level Design Sketches
