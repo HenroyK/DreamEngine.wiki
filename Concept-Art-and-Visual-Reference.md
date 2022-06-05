@@ -24,5 +24,8 @@ The game is low poly with a colourful and bright aesthetic reinforcing the setti
 ## Game Design
 ### Powerup Concept Sketches
 ![PowerupSketches](https://user-images.githubusercontent.com/59614155/171845681-15f2fbf4-79d6-4205-88d8-61437fd4e657.jpg)
+### Mechanics Sketches
+![GameMechanics](https://user-images.githubusercontent.com/59614155/172041485-bf2e4492-5f3c-4ea9-b817-197ae8ba94b1.jpg)
+
 ### Level Segment Concepts
 ![LevelDesignPossible](https://user-images.githubusercontent.com/59614155/171910479-be3fe931-e475-460a-9480-9154c08c3b32.png)
