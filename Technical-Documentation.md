@@ -9,7 +9,10 @@ As the game is demonstration focused, it should be able to reset when left idle.
 The game should be understandable on how to play at first glance or within the first minute of play.
 # Tech Design
 ## Design Patterns
-Factory for objects ("timeline")
+[Observer Pattern](https://refactoring.guru/design-patterns/observer)
+The command list is heavily focused on this design pattern. Objects are subscribed to the message which the game controller sends out (through the command list), responding appropriately to what is received. The level itself can receive command messages like a change in speed to mass update the speed without the need for iterating through them.
+[Factory Pattern](https://refactoring.guru/design-patterns/factory-method)
+The game controller uses the factory design pattern for the handling of objects within the game. New objects are created by the controller, which allows it to keep a reference to it. This is primarily used for functionality like the checkpoint system which takes a snapshot of the current level and rebuilds it to that state when respawning.
 # Coding Standards
 Camel case is to be used for variable names. E.g. foo, bar, fooBar, barFoo
 
@@ -26,6 +29,4 @@ Curly brackets are on separate lines.
 
 # Infrastructure
 ## Game engine
-The game is created using Unity 2021.2.8 for PC.
-## Audio
-### Unity inbuilt audio
+The game is created using Unity 2021.2.8 for PC. (Will be updated to 2021.3.5f1)
