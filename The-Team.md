@@ -41,6 +41,14 @@
 <br>Narrative Writer
 <br>[a.nateogz2041@gmail.com](mailto:a.nateogz2041@gmail.com)
 
+**Hamish Owen**
+<br>Level Designer
+<br>htjowen@hotmail.com
+
+**Kyle Jadraque**
+<br>2D Artist
+<br>102582953@student.swin.edu.au
+
 **Alec Stewart**
 <br>Designer 
 <br>stewart.aw99@gmail.com
