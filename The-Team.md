@@ -30,7 +30,7 @@
 
 **Thomas McDonald**
 <br>Animator / Artist
-<br>[tmcd0683@gmail.com](mailto:tmcd0683@gmail.com)
+<br>[102097525@student.swin.edu.au](mailto:102097525@student.swin.edu.au)
 <br>Creating, animating and rigging models in 3d mainly using Autodesk Maya and Blender.
 
 **Lucas O'Connor**
