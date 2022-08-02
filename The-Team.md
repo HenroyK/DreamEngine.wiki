@@ -49,9 +49,4 @@
 <br>2D Artist
 <br>102582953@student.swin.edu.au
 
-**Alec Stewart**
-<br>Designer 
-<br>stewart.aw99@gmail.com
-<br> Character, GDD, and aesthetic focus. 
-
 _In alphabetical order by last name_
