@@ -3,7 +3,7 @@ The purpose of this section is to outline the testing process for the design and
 ## General testing
 Weekly during the bunker session, after all major changes have been merged onto the main branch. A general test of the game is done to analyse the new mechanics and design changes of the previous week. The main outcomes of this test are:
 * How does the game currently play / feel?
-* Is there anything that needs to be added?
+* Is there anything that needs to be added or removed?
 * Is there anything that needs to be changed?
 ### [Testing Log](https://docs.google.com/document/d/1lGFIcns6kRf35X6E2yed9kAAiKiKCllQY0-VDXNNwlU/)
 ## Public game testing
