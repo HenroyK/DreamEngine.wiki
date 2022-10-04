@@ -35,7 +35,7 @@ The music will change depending on the level/events in the level. For example, t
 We want the player to feel that their skills directly affect the gameplay, and this should extend to the audio. As the game gradually gets more challenging, as they get better at the game, this increase in difficulty should be directly comparable to the complexity and feel of the music.
 
 ### GitHub Video File
-[![Sonic-R](https://user-images.githubusercontent.com/59614155/170830007-9339256e-f29f-46e1-bc1f-da8c12c8b276.mp4)]
+[![Sonic-R](https://user-images.githubusercontent.com/59614155/170830007-9339256e-f29f-46e1-bc1f-da8c12c8b276.mp4)]]
 ### Youtube Link
 [![Friend In Me Audio Style References](https://youtube-md.vercel.app/QIdz5zWSbYU/640/360)](https://www.youtube.com/watch?v=QIdz5zWSbYU)
 
