@@ -15,3 +15,5 @@ For the schedule, our group has been mainly using Trello for scheduling tasks an
 ![image](https://user-images.githubusercontent.com/62001153/164967367-f8254e8b-531a-446f-9bc3-b0e05a1a9f12.png)
 
 ![image](https://user-images.githubusercontent.com/62001153/164967406-f631b93d-5b28-4ac0-a168-9b0e2b97484a.png)
+
+![image](https://user-images.githubusercontent.com/62001153/193799754-db1ec468-d944-48b3-8bb6-682a052b0ca5.png)
