@@ -1,7 +1,8 @@
 ## Player Objectives/Goals
 The player’s short-term goal is to reach the end of a set level while dodging environmental obstacles both in the world
 and imagined (e.g. road signs, cars, pedestrians). Whereas the player's long-term goal is to reach a successful conclusion for the narrative and the child's story. 
-We latter on decided to add in coins and a score system as new goals for the player to achieve.
+
+We later on decided to add in coins and a score system as new goals for the player to achieve.
 ![Coin animation](https://user-images.githubusercontent.com/62001153/193744797-105c3068-71ce-4903-9243-487262c180ca.png)
 
 
