@@ -37,7 +37,7 @@ We want the player to feel that their skills directly affect the gameplay, and t
 ### GitHub Video File
 https://user-images.githubusercontent.com/59614155/170830007-9339256e-f29f-46e1-bc1f-da8c12c8b276.mp4# 
 ### Youtube Link
-[![Friend In Me Audio Style References](https://youtube-md.vercel.app/QIdz5zWSbYU/640/360)](https://www.youtube.com/watch?v=QIdz5zWSbYU)
+![Friend In Me Audio Style References](https://youtube-md.vercel.app/QIdz5zWSbYU/640/360)](https://www.youtube.com/watch?v=QIdz5zWSbYU)
 
 ### Audio Style References Timestamps
 **[00:00](https://youtu.be/QIdz5zWSbYU) - Sonic R - Options Screen**
