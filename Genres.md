@@ -6,3 +6,6 @@ Our game is a platformer, with the primary objective to move (platform) our play
 While primarily a platformer, our other main focus is the game's narrative and appeal to the player's emotions. This is portrayed through cutscenes, the conversations the parents have about events, and the nostalgia of the songs played on the radio.
 
 ![C-Scene-p01](https://user-images.githubusercontent.com/62001153/193741854-39f8ce3a-4af4-4b89-9cde-19272508c26d.png)
+![C-Scene-p02](https://user-images.githubusercontent.com/62001153/193742289-65c52300-6ee2-4470-982c-e26cb380e929.png)
+![C-Scene-p03](https://user-images.githubusercontent.com/62001153/193742336-46393b99-a3d1-4907-9e4e-bdd07da8fb0e.png)
+![C-Scene-p04](https://user-images.githubusercontent.com/62001153/193742377-e2d3eaa3-f33f-49c1-ae00-0a9fddf86d28.png)
