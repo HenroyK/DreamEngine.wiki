@@ -1,4 +1,4 @@
-The primary platform that the game will be played on is on PC with keyboard controls. 
+The primary platform that the game will be played on is on PC with keyboard controls and controller support. 
 This platform has been chosen because it allows for ease of development and distribution.
 
 If the project goes smoothly, the team will add mobile support. This would be a nice addition because the mechanics and controls of the game would be compatible on mobile since it is a side-scrolling platform with limited GUI objects that won't clutter the phone screen.
@@ -11,3 +11,5 @@ _PC is a definite confirmation for the platforms, but we are looking at adding m
 _* Why is your project uniquely suited to this/these platform/s
        _* Research this component and provide a brief, evidence-based argument to support your platform selection
 --->
+
+![control scheme](https://user-images.githubusercontent.com/62001153/193745104-49c5e5f5-255f-43f7-ac61-b4db885b3889.png)
