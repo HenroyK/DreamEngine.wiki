@@ -54,3 +54,5 @@ Our brand voice should match the rest of our identity, both as a game and develo
 ### Game Logo
 <img src="https://cdn.discordapp.com/attachments/951031312037339136/967668115850809354/logo6.png" width="400">
 
+[Twitter](https://twitter.com/FriendInMeGame)
+
