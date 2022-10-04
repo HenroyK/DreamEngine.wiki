@@ -12,6 +12,7 @@ The tutorial will demonstrate how the player is to move and reach the goal in di
 Players should be able to return to this tutorial at any time, allowing them to be refreshed on the controls. 
 
 <img width="446" alt="Capture3" src="https://user-images.githubusercontent.com/62001153/163920948-9a996876-3196-464b-acbf-1cbb6c329f30.PNG">
+![](https://cdn.discordapp.com/attachments/899893664887758884/966160619160088696/Concept.png) 
 
 ## Player Movement
 The player traverses the play space via jumping, sliding, swinging and a variety of other parkour
