@@ -10,7 +10,7 @@ We later on decided to add in coins and a score system as new goals for the play
 The tutorial will demonstrate how the player is to move and reach the goal in different ways by moving between the foreground, midground, and background. This should be done in an immersive way, fitting with the narrative.
 
 Players should be able to return to this tutorial at any time, allowing them to be refreshed on the controls. 
-<img width="446" alt="Concept" src="https://user-images.githubusercontent.com/62001153/193746493-510e8422-fc15-4894-9072-7bec8f4c05e1.PNG"
+![Concept](https://user-images.githubusercontent.com/62001153/193746640-011f881e-ea4e-46df-96a5-1ec252fee015.png)
 <img width="446" alt="Capture3" src="https://user-images.githubusercontent.com/62001153/163920948-9a996876-3196-464b-acbf-1cbb6c329f30.PNG">
 
 
