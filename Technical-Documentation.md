@@ -28,7 +28,8 @@ Curly brackets are on separate lines.
 # Filename standards
 
 # Infrastructure
-##File storage
+
+# File storage
 
 [Google Drive](https://drive.google.com/drive/folders/1Xel08qy_AaQ8Utk4CijwpB96ZH8vNLNv?usp=sharing)
 
