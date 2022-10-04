@@ -25,5 +25,7 @@ The controls in the alpha version of the game are:
 | W/S         | Forward/Back|
 | Space       | Jump        |  
 | Shift + A/D |     Dash    |
+
+
 ![control scheme](https://user-images.githubusercontent.com/62001153/193742650-fa6b4644-624a-4dda-a661-3358f37a78dd.png)
 
