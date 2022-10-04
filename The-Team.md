@@ -50,7 +50,7 @@
 <br>102582953@student.swin.edu.au
 
 **Fernando**
-<br>Composer
+<br>Composer from Melbourne polytechnic
 <br>
 
 _In alphabetical order by last name_
