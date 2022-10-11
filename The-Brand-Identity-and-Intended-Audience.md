@@ -58,3 +58,5 @@ Our brand voice should match the rest of our identity, both as a game and develo
 
 [Twitter](https://twitter.com/FriendInMeGame)
 
+[Itch.io](https://dreamengine.itch.io/a-friend-in-me)
+
