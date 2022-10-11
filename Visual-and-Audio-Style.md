@@ -67,7 +67,8 @@ We want the player to feel that their skills directly affect the gameplay, and t
 ### Sound Effect Overview
 The sound effects in our game should also fit the previously mentioned aesthetic quality of our audio design. The will be a lot of diegetic sound effects used in our game as warnings for the player to avoid certain obstacles or for them to prepare them for a certain kind of platforming. These should fit within our audio feel; however, they should be distinct enough for players to know that they’re not just atmospheric or part of the game's soundtrack.  
 ### Sound Effect References
-[![Friend In Me Sound Effect References](https://youtube-md.vercel.app/7-qB33LWwFM/640/360)](https://www.youtube.com/watch?v=7-qB33LWwFM)
+
+[![Friend In Me Audio Style References](https://user-images.githubusercontent.com/62001153/193755516-dff6c69b-4b95-429c-96ba-658b2a2809dc.PNG)](https://www.youtube.com/watch?v=7-qB33LWwFM)
 
 ### Sound Effect References Timestamps
 
