@@ -30,6 +30,8 @@ The game is low poly with a colourful and bright aesthetic reinforcing the setti
 ### Level Segment Concepts
 ![LevelDesignPossible](https://user-images.githubusercontent.com/59614155/171910479-be3fe931-e475-460a-9480-9154c08c3b32.png)
 
-### cutscene Concepts 
+### Cutscene Concepts 
+![image](https://user-images.githubusercontent.com/62001153/194999600-7a8fe89a-f37e-4528-b521-b5f81e7c1511.png)
+
 ![image](https://user-images.githubusercontent.com/62001153/194999422-702ad8eb-928e-4789-a655-23e6b1f063ae.png)
 
