@@ -36,7 +36,7 @@ We want the player to feel that their skills directly affect the gameplay, and t
 
 ### GitHub Video File
 
-[![Sonic-R](https://user-images.githubusercontent.com/62001153/193755516-dff6c69b-4b95-429c-96ba-658b2a2809dc.PNG)](https://www.youtube.com/watch?v=fJXNx-EZGro)
+[![Sonic-R](<"https://user-images.githubusercontent.com/62001153/193755516-dff6c69b-4b95-429c-96ba-658b2a2809dc.PNG" width="50%" height="50%">)](https://www.youtube.com/watch?v=fJXNx-EZGro)
 
 ### Youtube Link
 [![Friend In Me Audio Style References](https://youtube-md.vercel.app/QIdz5zWSbYU/640/360)](https://www.youtube.com/watch?v=QIdz5zWSbYU)
