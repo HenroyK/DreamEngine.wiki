@@ -55,7 +55,7 @@ Our brand voice should match the rest of our identity, both as a game and develo
 <img src="https://cdn.discordapp.com/attachments/951031312037339136/967668115850809354/logo6.png" width="400">
 
 ## Social Media
-
+### Itch.io
 [![Itch.io](https://user-images.githubusercontent.com/62001153/195761418-fadb7979-2874-49a2-be2f-aef632673a4f.png)](https://dreamengine.itch.io/a-friend-in-me)
-
+### Twitter
 [![Twitter](https://user-images.githubusercontent.com/62001153/195761300-e6eb4131-213e-4914-ad8e-80eee0f3be69.png)](https://twitter.com/FriendInMeGame)
