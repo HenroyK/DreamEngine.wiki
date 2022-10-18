@@ -32,6 +32,8 @@ Above is an early concept for the game's level. It roughly blocks out the gamepl
 ### Below are some concepts for a cutscene
 
 ![cutscene concept](https://user-images.githubusercontent.com/84751545/195840015-1aa389ac-f278-488c-85b7-66a88acab938.png)
+### Final Cutscenes
+![1](https://user-images.githubusercontent.com/62001153/196342444-ba236e57-3164-4b03-97f0-8f5621bc8df8.png)
 
 ![credits](https://user-images.githubusercontent.com/84751545/195840206-a876103d-4090-4317-8dc0-a5fccce60a0c.png)
 
