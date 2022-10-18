@@ -26,7 +26,7 @@ Curly brackets are on separate lines.
 
 ## Assets
 # Filename standards
-
+We mainly used either "NameOfThing" with caps and no spaces or "Name_Of_Thing" with underscores as our naming conventions.
 # Infrastructure
 ## File storage
 
