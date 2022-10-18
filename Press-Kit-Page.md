@@ -125,9 +125,12 @@ In alphabetical order by last name
 
 Thanks to our Unit Convener Andrew Trevillian and Tutors, David Harris and Louie Roots for helping the game along the way.
 ### Gameplay
+
 [![Friend In Me Gameplay](https://user-images.githubusercontent.com/62001153/196333003-aac0c482-3bcc-4c64-9ec3-e8d01ae9f72c.PNG)](https://youtu.be/hDwOwQtyBG4)
 
 Our game at Pax, thanks for everyone who came to see us!
+
+### Socials
 
 Our Twitter: https://twitter.com/FriendInMeGame
 
