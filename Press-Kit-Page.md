@@ -4,7 +4,7 @@
 
 We are a group of 11 university students studying at Swinburne University of Technology. We are a mixture of animation & games & computer science, from the Bachelor of Games and Interactivity and Bachelor of Computer Science. This gives the team a wide variety of skills which we have combined to create the game studio Dream Engine.
 
-![FIM](https://user-images.githubusercontent.com/84751545/195839113-48ba049c-de08-4ca3-8f5e-7ace4b6e18a8.png)
+[![AFriendInMe](https://user-images.githubusercontent.com/62001153/164967020-9100297a-c08a-49e9-a162-6b908c156ee8.png)](https://dreamengine.itch.io/a-friend-in-me)
 
 Dream Engine has created its first game called A Friend In Me. The game has us follow Jordan and his imaginary friend Harry who used to distract Jordan from troubles and issues in his life.
 
