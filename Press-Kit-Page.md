@@ -29,7 +29,7 @@ Above is an early concept for the game's level. It roughly blocks out the gamepl
 ### Mechanics Sketches
 ![GameMechanics](https://user-images.githubusercontent.com/59614155/172041485-bf2e4492-5f3c-4ea9-b817-197ae8ba94b1.jpg)
 
-Below are some concepts for a cutscene.
+###Below are some concepts for a cutscene
 
 ![cutscene concept](https://user-images.githubusercontent.com/84751545/195840015-1aa389ac-f278-488c-85b7-66a88acab938.png)
 
