@@ -18,4 +18,5 @@ We later decide to scrap power-ups and hopping as we focused the game in. Allowi
 ![Gameplayloop](https://user-images.githubusercontent.com/59614155/171015620-cd7d736f-b84d-4e32-9458-05b5f2a8dbcf.png)
 
 ## Gameplay
+Here is some of the recorded gameplay from Pax.
 [![Friend In Me At Pax](https://user-images.githubusercontent.com/62001153/195760932-7939077f-782e-4d51-ac66-e0dd7dd0b94d.PNG)](https://www.youtube.com/watch?v=hDwOwQtyBG4)
