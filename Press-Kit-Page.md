@@ -20,6 +20,11 @@ Harry is the character the player controls moving them through the environment d
 
 ![level concept](https://user-images.githubusercontent.com/84751545/195839784-e07757a0-aa54-4e1c-83f8-bd627abb6dae.png)
 
+### Powerup Concept Sketches
+![PowerupSketches](https://user-images.githubusercontent.com/59614155/171845681-15f2fbf4-79d6-4205-88d8-61437fd4e657.jpg)
+### Mechanics Sketches
+![GameMechanics](https://user-images.githubusercontent.com/59614155/172041485-bf2e4492-5f3c-4ea9-b817-197ae8ba94b1.jpg)
+
 Above is an early concept for the game's level. It roughly blocks out the gameplay.
 
 ![game](https://user-images.githubusercontent.com/84751545/195839863-ecdffc24-5bfc-40b9-81dc-01ac8d1cd4e5.png)
