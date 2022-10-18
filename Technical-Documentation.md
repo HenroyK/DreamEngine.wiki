@@ -28,11 +28,10 @@ Curly brackets are on separate lines.
 # Filename standards
 
 # Infrastructure
-
 ## File storage
 
 [Google Drive](https://drive.google.com/drive/folders/1Xel08qy_AaQ8Utk4CijwpB96ZH8vNLNv?usp=sharing)
-
+![infrastructure](https://user-images.githubusercontent.com/62001153/196338717-ac7a220f-6add-4ce4-9b33-aa7d5e00ecf6.png)
 [GitHub](https://github.com/HenroyK/DreamEngine)
 
 ## Game engine
