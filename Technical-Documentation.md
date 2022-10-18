@@ -36,4 +36,4 @@ Curly brackets are on separate lines.
 [GitHub](https://github.com/HenroyK/DreamEngine)
 
 ## Game engine
-The game is created using Unity 2021.2.8 for PC. (Will be updated to 2021.3.5f1)
+The game is created using Unity 2021.2.8 for PC. We have since updated to 2021.3.5f1.
