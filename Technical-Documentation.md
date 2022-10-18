@@ -33,6 +33,6 @@ We mainly used either "NameOfThing" with caps and no spaces or "Name_Of_Thing" w
 [Google Drive](https://drive.google.com/drive/folders/1Xel08qy_AaQ8Utk4CijwpB96ZH8vNLNv?usp=sharing)
 ![infrastructure](https://user-images.githubusercontent.com/62001153/196338889-df48b3da-5cf2-4076-9445-261fd56d0f49.png)
 [GitHub](https://github.com/HenroyK/DreamEngine)
-
+![git files](https://user-images.githubusercontent.com/62001153/196339471-b1a29848-bb4b-4452-9391-84b552e2e23f.png)
 ## Game engine
 The game is created using Unity 2021.2.8 for PC. We have since updated to 2021.3.5f1.
