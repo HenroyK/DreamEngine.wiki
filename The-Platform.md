@@ -13,3 +13,6 @@ _* Why is your project uniquely suited to this/these platform/s
 --->
 
 ![control scheme](https://user-images.githubusercontent.com/62001153/193745104-49c5e5f5-255f-43f7-ac61-b4db885b3889.png)
+
+We as a group also decide to create an itch.io page this gave us another goal to focus on other than the final submission. This gave the team a place to show off the game post Pax and incorporate any feedback we received at Pax and from the itch page.
+![Itch.io](https://dreamengine.itch.io/a-friend-in-me)
