@@ -14,9 +14,9 @@ The command list is heavily focused on this design pattern. Objects are subscrib
 [Factory Pattern](https://refactoring.guru/design-patterns/factory-method)
 The game controller uses the factory design pattern for the handling of objects within the game. New objects are created by the controller, which allows it to keep a reference to it. This is primarily used for functionality like the checkpoint system which takes a snapshot of the current level and rebuilds it to that state when respawning.
 # Coding Standards
-Camel case is to be used for variable names. E.g. foo, bar, fooBar, barFoo
+Camel case is to be used for variable names. E.g. foo, bar, fooBar, barFoo.
 
-Variable names should be short or abbreviations of what it relates to. E.g. rigidbody > rb, current > cur, movement > move
+Variable names should be short or abbreviations of what it relates to. E.g. rigidbody > rb, current > cur, movement > move.
 
 Variables should be listed with public first then private.
 
