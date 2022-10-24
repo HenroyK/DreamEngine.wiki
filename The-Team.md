@@ -55,4 +55,4 @@
 
 _In alphabetical order by last name_
 
-**Thanks to our Unit Convenor Andrew Trevillian and Tutors, David Harris and Louie Roots for helping the game along the way**
+**Thanks to our Unit Convenor Andrew Trevillian and Tutors, David Harris and Louie Roots for helping the game along the way.**
