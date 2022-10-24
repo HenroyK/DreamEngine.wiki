@@ -21,4 +21,5 @@ We also had weekly meeting on Discord and IRL meeting in the bunker to discuss a
 ![image](https://user-images.githubusercontent.com/62001153/164967406-f631b93d-5b28-4ac0-a168-9b0e2b97484a.png)
 
 # Second Draft Level Design Unity
+![image](https://user-images.githubusercontent.com/62001153/197432068-c12067d2-f3b2-4eeb-960e-8bcaf737edbe.png)
 ![image](https://user-images.githubusercontent.com/62001153/193799754-db1ec468-d944-48b3-8bb6-682a052b0ca5.png)
