@@ -1,7 +1,7 @@
 ## Mechanics
 | Mechanic | Context |
 | ------------- | ------------- |
-| Autorun  | Players will automatically run, allowing them to focus on dodging obstacles   |
+| Autorun  | Players will automatically run, allowing them to focus on dodging obstacles.   |
 | Jump  | A standard jump. Low amount of air control, rather skill-based so if a player makes a jump they must commit to it. A jump must be finished before beginning a new one, restricting the time between jumping so you can't just mash it. |
 | Hop| A hop is much smaller than a jump, more about being vertical than horizontal. This is for small obstacles such as flying objects, or for a general readjustment of the character.  |
 | Dash | A dash is entirely horizontal. The player uses this when they want to save themselves from a lower obstacle, general platforming, or when committing to a riskier move, such as a very far distance between platforms. |
