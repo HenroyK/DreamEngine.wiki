@@ -1,5 +1,5 @@
 # The Schedule
-For the schedule, our group has been mainly using Trello for scheduling tasks and deadlines
+For the schedule, our group has been mainly using Trello for scheduling tasks and deadlines.
 ### [Trello (Software team)](https://trello.com/b/PAutgiyF/software-team-game-collab-project-2022)
 ### [Trello (Whole team)](https://trello.com/b/h02v2y2N/game-project-2022)
 
