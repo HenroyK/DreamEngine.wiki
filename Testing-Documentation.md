@@ -14,3 +14,5 @@ During the session, its important to follow these guides.
 * Ask "What did you think / how did the game feel" right after finishing
 * Ask "Did you understand the concept of the game was"
 * Ask thoughts on specific mechanics or design choices. Especially those recently implemented / targeted for feedback
+![image](https://user-images.githubusercontent.com/62001153/197436157-ff85879a-2ba8-4985-8f37-16f6435a3cf7.png)
+Some analytics from our Itch.io page which was another place we had for public testing.
