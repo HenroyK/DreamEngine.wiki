@@ -11,7 +11,7 @@ Where possible, a new branch is created for major features that needs to be work
 ### [Trello (Software team)](https://trello.com/b/PAutgiyF/software-team-game-collab-project-2022)
 ### [Trello (Whole team)](https://trello.com/b/h02v2y2N/game-project-2022)
 ## Communication
-### Discord
+## Discord
 The primary method of communication between team members is Discord. There is a group for the team as a whole and the software team itself to use.
 ### [Discord](https://discord.gg/xt5rDESFZH)
 ### Meetings
