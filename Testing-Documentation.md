@@ -20,4 +20,4 @@ Some analytics from our Itch.io page which was another place we had for public t
 Performance testing should be accomplished with reference to the following metrics. The game should be tested on both low end machines (like laptops) and desktop PCs. Performance testing may be done in editor, but ideally should be done in a build of the game where possible.
 * FPS - Implement an FPS counter and manually track the FPS of the game. If needed, the game can write a message to a file or the debug log if the FPS drops below the desired target. Ideally FPS should stay above 60.
 * Memory Usage - Use Task Manager to track memory usage of the game. Run through the game multiple times without closing it to monitor for memory leaks.
-* Loading Time - Track loading times of scenes.
+* Loading Time - Use a stopwatch or similar to track loading times of scenes. Loading times should not take more than a few seconds.
