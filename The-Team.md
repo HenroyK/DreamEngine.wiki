@@ -1,6 +1,6 @@
 ## Contact information:
 
-**Venkatesh Aravendan (V)**
+**Venkatesh Aravendan**
 <br>Producer
 <br>[venki.aravendan@gmail.com](mailto:venki.aravendan@gmail.com)
 
