@@ -20,7 +20,7 @@
 
 **Henry Kavadias-Barnes**
 <br>Lead Programmer
-<br>bkyrneh@gmail.com
+<br>hkavadiasbarnes@gmail.com
 <br>Programmer, Unity game engine setup, and GitHub repository Manager.
 
 **Heath Legg**
